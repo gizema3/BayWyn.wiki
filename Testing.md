@@ -1,5 +1,5 @@
-## Testing
-Both manual and unit testings completed.
+
+Both manual and unit testing completed.
 
 ### Unit Testing
 Problems identified within first unit testing has been solved.
