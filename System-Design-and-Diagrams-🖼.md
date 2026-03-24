@@ -45,6 +45,10 @@
 ### Login Sequence Diagram
 <img width="1251" height="881" alt="Screenshot 2026-03-24 203457" src="https://github.com/user-attachments/assets/b22ada60-78a2-4d35-976a-114438f4d515" />
 
+### Job Status Sequence Diagram
+<img width="1476" height="1097" alt="Screenshot 2026-03-24 210751" src="https://github.com/user-attachments/assets/e5e5f6b3-d2cf-47d9-91f2-94dcb855e212" />
+
+
 ### Data Models Class Diagram
 <img width="818" height="602" alt="Screenshot 2026-03-24 204453" src="https://github.com/user-attachments/assets/8e999ba1-8d3d-4a55-a12a-c6901c03489a" />
 
