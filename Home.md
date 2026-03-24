@@ -5,10 +5,9 @@ BayWyn Courier Management system has been designed for BayWyn courier company wh
 1. Features
 2. System Architecture
 3. User Roles
-4. Version Control
-5. System Design and Diagrams
-6. Testing
-7. How to Run
+4. System Design and Diagrams
+5. Testing
+
 
 ## Key Capabilities 📌
 * Role-based login and access control
