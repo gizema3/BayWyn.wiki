@@ -2,26 +2,26 @@
 
 Role-based access control has been assigned the following accounts:
 
-###OM(Owner/Manager)
+### OM(Owner/Manager)
 Miss Jones
 * Username: Jones
 * Password: j1234
 * Have full access to contracts, jobs, and reports.
 
-###A(Admin)
+### A(Admin)
 Mrs Kapoor
 * Username: Kapoor
 * Password: k1234
 * Have access to contracts and reports.
 
-###LC (Logistics Coordinator)
+### LC (Logistics Coordinator)
 Mr Gavin
 * Username: Gavin
 * Password: g1234
 * Have access to courier jobs.
 
 
-###C(Courier)
+### C(Courier)
 Couriers
 * Username: Courier
 * Password: c1234
