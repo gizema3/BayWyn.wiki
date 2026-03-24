@@ -1,4 +1,4 @@
-**###Welcome to the BayWyn wiki!** 🚚🚚🚚
+### Welcome to BayWyn Wiki! 🚚🚚🚚
 BayWyn Courier Management system has been designed for BayWyn courier company which operates within Conwy county. The system uses user access control which assigned based on the roles within the company. Users with various access levels can generate reports, create deliveries, create customer contracts, assign couriers and update status of deliveries. 
 
 ## Wiki Pages📒
@@ -10,14 +10,14 @@ BayWyn Courier Management system has been designed for BayWyn courier company wh
 6. Testing
 7. How to Run
 
-**##Key Capabilities** 📌
+## Key Capabilities 📌
 * Role-based login and access control
 * Customer contract management
 * Courier job creation and management
 * Courier assignment management
 * Delivery reports
 
-**##Technologies Used** 🖥
+## Technologies Used🖥
 * C# (.NET, WPF)
 * MVVM
 * Git
